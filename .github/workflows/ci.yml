@@ -23,7 +23,7 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
 
-      - name: Setup Java
+      - name: Setup Java & Maven
         uses: actions/setup-java@v4
         with:
           distribution: 'temurin'
